@@ -1,0 +1,10 @@
+{
+  "input": {
+    "src_audio_b64": "PASTE_BASE64_OF_SOURCE_WAV_HERE",
+    "ref_audio_b64": "PASTE_BASE64_OF_REFERENCE_WAV_HERE",
+    "nfe": 32,
+    "cfg": 2.5,
+    "sway": -1.0,
+    "speed": 1.0
+  }
+}
